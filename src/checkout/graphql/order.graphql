@@ -53,6 +53,7 @@ fragment OrderFragment on Order {
 	number
 	userEmail
 	isPaid
+	isShippingRequired
 	discounts {
 		type
 		name

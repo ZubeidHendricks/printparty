@@ -28,6 +28,7 @@ export const OrderConfirmation = () => {
 					voucherCode={order?.voucher?.code}
 					totalPrice={order?.total}
 					subtotalPrice={order?.subtotal}
+					isShippingRequired={order?.isShippingRequired}
 					editable={false}
 				/>
 			</Suspense>

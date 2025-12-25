@@ -27,6 +27,7 @@ interface SummaryProps {
 	voucherCode?: string | null;
 	discount?: MoneyType | null;
 	shippingPrice: GrossMoney;
+	isShippingRequired?: boolean;
 }
 
 export const Summary: FC<SummaryProps> = ({
@@ -38,6 +39,7 @@ export const Summary: FC<SummaryProps> = ({
 	voucherCode,
 	shippingPrice,
 	discount,
+	isShippingRequired = true,
 }) => {
 	return (
 		<div
@@ -92,7 +94,9 @@ export const Summary: FC<SummaryProps> = ({
 						negative
 					/>
 				))}
-				<SummaryMoneyRow label="Shipping cost" ariaLabel="shipping cost" money={shippingPrice?.gross} />
+				{isShippingRequired && (
+					<SummaryMoneyRow label="Shipping cost" ariaLabel="shipping cost" money={shippingPrice?.gross} />
+				)}
 				<Divider className="my-4" />
 				<div className="flex flex-row items-baseline justify-between pb-4">
 					<div className="flex flex-row items-baseline">

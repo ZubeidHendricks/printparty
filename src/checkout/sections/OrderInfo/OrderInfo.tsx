@@ -1,5 +1,6 @@
 import { DeliverySection } from "./DeliverySection";
 import { PaymentSection } from "./PaymentSection";
+import { DigitalDownloadsSection } from "./DigitalDownloadsSection";
 import { Section } from "./Section";
 import { Address } from "@/checkout/components/Address";
 import { useOrder } from "@/checkout/hooks/useOrder";
@@ -12,6 +13,7 @@ export const OrderInfo = () => {
 	return (
 		<section className="mt-8">
 			<PaymentSection />
+			<DigitalDownloadsSection />
 			<DeliverySection deliveryMethod={deliveryMethod} />
 			<Section title="Contact details">
 				<p>{userEmail}</p>

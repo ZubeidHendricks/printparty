@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Digital Art Pack 1",
+    "description": "Beautiful collection of digital artwork for your projects",
+    "category": "Digital Downloads",
+    "price": 29.99,
+    "currency": "USD",
+    "sku": "DIGI-ART-001",
+    "productType": "digital-product",
+    "downloadUrl": "https://printparty.co.za/files/art-pack-1.zip"
+  },
+  {
+    "name": "E-Book: Web Design Guide",
+    "description": "Comprehensive guide to modern web design",
+    "category": "Digital Books",
+    "price": 19.99,
+    "currency": "USD",
+    "sku": "EBOOK-WEB-001",
+    "productType": "digital-product",
+    "downloadUrl": "https://printparty.co.za/files/web-design-guide.pdf"
+  },
+  {
+    "name": "Music Track: Summer Vibes",
+    "description": "Royalty-free music track perfect for videos",
+    "category": "Digital Music",
+    "price": 9.99,
+    "currency": "USD",
+    "sku": "MUSIC-SUM-001",
+    "productType": "digital-product",
+    "downloadUrl": "https://printparty.co.za/files/summer-vibes.mp3"
+  },
+  {
+    "name": "Design Templates Pack",
+    "description": "50+ professional design templates",
+    "category": "Digital Downloads",
+    "price": 49.99,
+    "currency": "USD",
+    "sku": "TEMP-PACK-001",
+    "productType": "digital-product",
+    "downloadUrl": "https://printparty.co.za/files/templates-pack.zip"
+  },
+  {
+    "name": "Photography Presets",
+    "description": "Lightroom presets for stunning photos",
+    "category": "Digital Downloads",
+    "price": 14.99,
+    "currency": "USD",
+    "sku": "PHOTO-PRE-001",
+    "productType": "digital-product",
+    "downloadUrl": "https://printparty.co.za/files/photo-presets.zip"
+  }
+]

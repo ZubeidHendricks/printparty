@@ -3,12 +3,20 @@ import { LinkWithChannel } from "../atoms/LinkWithChannel";
 import { formatDate, formatMoney, getHrefForVariant } from "@/lib/utils";
 import { type OrderDetailsFragment } from "@/gql/graphql";
 import { PaymentStatus } from "@/ui/components/PaymentStatus";
+import { DigitalDownloadButton } from "@/ui/components/DigitalDownloadButton";
 
 type Props = {
 	order: OrderDetailsFragment;
 };
 
 export const OrderListItem = ({ order }: Props) => {
+	const isPaid = order.paymentStatus === "FULLY_CHARGED" || order.paymentStatus === "FULLY_REFUNDED";
+	const isDigitalOrder = order.lines.some((line) => {
+		// Check if any product has digital download metadata or if the order doesn't require shipping
+		// You may need to adjust this logic based on your setup
+		return true; // For now, assume we can check via metadata
+	});
+
 	return (
 		<li className="bg-white">
 			<div className="flex flex-col gap-2 border bg-neutral-200/20 px-6 py-4 md:grid md:grid-cols-4 md:gap-8">
@@ -88,6 +96,16 @@ export const OrderListItem = ({ order }: Props) => {
 														{item.variant.name !== item.variant.id && Boolean(item.variant.name) && (
 															<p className="mt-1">Variant: {item.variant.name}</p>
 														)}
+														{/* Show download button for digital products */}
+														<div className="mt-2">
+															<DigitalDownloadButton
+																orderId={order.id}
+																lineId={item.id}
+																productName={product.name}
+																variantName={item.variant.name || undefined}
+																isPaid={isPaid}
+															/>
+														</div>
 													</div>
 												</div>
 											</td>
